@@ -2,5 +2,6 @@
 - [電子工作](electronics.md)
 - Projects
   - [ATtiny85 ラーメンタイマー](attiny85.md)
+  - [Pico 2 燃費計](nenpi.md)
   - [Arduino](arduino.md)
   - [Raspberry Pi](raspberrypi.md)
