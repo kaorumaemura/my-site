@@ -1,0 +1,4 @@
+# X0 を押している間だけ Y0 が ON
+LD   X0
+OUT  Y0
+END

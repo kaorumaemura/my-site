@@ -1,0 +1,14 @@
+# X0 を押すたびに Y0 が ON / OFF（交互）
+# M0 = X0 の立ち上がりの 1 スキャンだけ ON、M1 = 前のスキャンの X0
+LD   X0
+ANDN M1
+OUT  M0
+LD   X0
+OUT  M1
+LD   M0
+ANDN Y0
+LDN  M0
+AND  Y0
+ORB
+OUT  Y0
+END

@@ -3,5 +3,6 @@
 - Projects
   - [ATtiny85 ラーメンタイマー](attiny85.md)
   - [Pico 2 燃費計](nenpi.md)
+  - [自作 PLC 328 版](plc328.md)
   - [Arduino](arduino.md)
   - [Raspberry Pi](raspberrypi.md)
