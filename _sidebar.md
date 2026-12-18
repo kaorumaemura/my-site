@@ -1,8 +1,6 @@
 - [ホーム](/)
-- [電子工作](electronics.md)
-- Projects
-  - [ATtiny85 ラーメンタイマー](attiny85.md)
-  - [Pico 2 燃費計](nenpi.md)
-  - [自作 PLC 328 版](plc328.md)
-  - [Arduino](arduino.md)
-  - [Raspberry Pi](raspberrypi.md)
+- 作品
+  - [ラーメンタイマー](sakuhin/ramen-timer.md)
+  - [燃費計](sakuhin/nenpi.md)
+  - [自作 PLC 328 版](sakuhin/plc328.md)
+- [このサイトについて](about.md)

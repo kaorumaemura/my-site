@@ -2,3 +2,4 @@
 *.obj
 *.lst
 *.map
+!sakuhin/plc328/plc.hex

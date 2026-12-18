@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
   <meta charset="UTF-8">
   <title>私のホームページ</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -13,8 +17,18 @@
   <script>
     window.$docsify = {
       name: '私のホームページ',
+      themeColor: '#5f8a76',
       loadSidebar: true,
       subMaxLevel: 2,
+      auto2top: true,
+      alias: {
+        // どの階層のページでも、いちばん上のサイドバーを使う
+        '/.*/_sidebar.md': '/_sidebar.md',
+        // 前のアドレスでも見られるように
+        '/attiny85': '/sakuhin/ramen-timer.md',
+        '/nenpi': '/sakuhin/nenpi.md',
+        '/plc328': '/sakuhin/plc328.md'
+      },
       copyCode: {
         buttonText: 'コピー',
         successText: 'コピーしました',
